@@ -6,6 +6,7 @@ import Link from 'next/link'
 const navLinks = [
   { href: '/', label: 'Home' },
   { href: '/datas', label: 'Datas' },
+  { href: '/feriados/2026', label: 'Feriados' },
   { href: '/segmentos', label: 'Segmentos' },
   { href: '/calendario', label: 'Calendário' },
 ]
