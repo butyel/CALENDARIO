@@ -9,6 +9,7 @@ const navLinks = [
   { href: '/feriados/2026', label: 'Feriados' },
   { href: '/segmentos', label: 'Segmentos' },
   { href: '/calendario', label: 'Calendário' },
+  { href: '/pragas-sazonais', label: 'Calendário Sazonal de pragas' },
 ]
 
 export default function Header() {
@@ -21,7 +22,7 @@ export default function Header() {
           Radar de Datas
         </Link>
 
-        <nav className="hidden items-center gap-1 md:flex">
+        <nav className="hidden items-center gap-1 lg:flex">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -53,7 +54,7 @@ export default function Header() {
 
         <button
           type="button"
-          className="flex items-center justify-center rounded-lg p-2 text-zinc-600 transition-colors hover:bg-zinc-100 md:hidden"
+          className="flex items-center justify-center rounded-lg p-2 text-zinc-600 transition-colors hover:bg-zinc-100 lg:hidden"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label={mobileOpen ? 'Fechar menu' : 'Abrir menu'}
         >
@@ -91,7 +92,7 @@ export default function Header() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-zinc-200 bg-white px-4 pb-4 pt-2 md:hidden">
+        <div className="border-t border-zinc-200 bg-white px-4 pb-4 pt-2 lg:hidden">
           <nav className="flex flex-col gap-1">
             {navLinks.map((link) => (
               <Link
